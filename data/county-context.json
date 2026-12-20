@@ -1,0 +1,598 @@
+{
+  "sources": {
+    "population2019": {
+      "name": "U.S. Census Bureau Population Estimates Program, Vintage 2019",
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2019/counties/totals/co-est2019-alldata.csv",
+      "note": "July 1, 2019 resident population estimate."
+    },
+    "population2020to2024": {
+      "name": "U.S. Census Bureau Population Estimates Program, Vintage 2024",
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv",
+      "note": "July 1 resident population estimates for 2020 through 2024. Released March 2025."
+    },
+    "saipe2024": {
+      "name": "U.S. Census Bureau Small Area Income and Poverty Estimates, 2024",
+      "url": "https://www.census.gov/data/datasets/2024/demo/saipe/2024-state-and-county.html",
+      "file": "https://www2.census.gov/programs-surveys/saipe/datasets/2024/2024-state-and-county/est24-md.txt",
+      "layout": "https://www2.census.gov/programs-surveys/saipe/technical-documentation/file-layouts/state-county/2024-estimate-layout.txt",
+      "note": "2024 estimates released January 2026. Confidence intervals are 90 percent intervals published by Census."
+    }
+  },
+  "state": {
+    "population": {
+      "2020": 6177935,
+      "2021": 6179403,
+      "2022": 6192440,
+      "2023": 6217062,
+      "2024": 6263220,
+      "2019": 6045680
+    },
+    "saipe2024": {
+      "name": "Maryland",
+      "povertyCount": 566300,
+      "povertyPct": 9.2,
+      "povertyPctLow": 8.9,
+      "povertyPctHigh": 9.5,
+      "childPovertyPct": 11.2,
+      "childPovertyPctLow": 10.4,
+      "childPovertyPctHigh": 12.0,
+      "medianIncome": 102835,
+      "medianIncomeLow": 101488,
+      "medianIncomeHigh": 104182
+    }
+  },
+  "counties": {
+    "24001": {
+      "population": {
+        "2019": 70416,
+        "2020": 67950,
+        "2021": 67671,
+        "2022": 67241,
+        "2023": 67296,
+        "2024": 67097
+      },
+      "saipe2024": {
+        "name": "Allegany County",
+        "povertyCount": 10139,
+        "povertyPct": 16.6,
+        "povertyPctLow": 13.5,
+        "povertyPctHigh": 19.7,
+        "childPovertyPct": 21.7,
+        "childPovertyPctLow": 15.9,
+        "childPovertyPctHigh": 27.5,
+        "medianIncome": 63215,
+        "medianIncomeLow": 59431,
+        "medianIncomeHigh": 66999
+      }
+    },
+    "24003": {
+      "population": {
+        "2019": 579234,
+        "2020": 593412,
+        "2021": 596354,
+        "2022": 598751,
+        "2023": 599965,
+        "2024": 602350
+      },
+      "saipe2024": {
+        "name": "Anne Arundel County",
+        "povertyCount": 39079,
+        "povertyPct": 6.6,
+        "povertyPctLow": 5.5,
+        "povertyPctHigh": 7.7,
+        "childPovertyPct": 7.9,
+        "childPovertyPctLow": 5.8,
+        "childPovertyPctHigh": 10.0,
+        "medianIncome": 127042,
+        "medianIncomeLow": 123274,
+        "medianIncomeHigh": 130810
+      }
+    },
+    "24005": {
+      "population": {
+        "2019": 827370,
+        "2020": 853338,
+        "2021": 850670,
+        "2022": 848873,
+        "2023": 848676,
+        "2024": 852425
+      },
+      "saipe2024": {
+        "name": "Baltimore County",
+        "povertyCount": 76854,
+        "povertyPct": 9.3,
+        "povertyPctLow": 8.2,
+        "povertyPctHigh": 10.4,
+        "childPovertyPct": 10.2,
+        "childPovertyPctLow": 7.7,
+        "childPovertyPctHigh": 12.7,
+        "medianIncome": 87865,
+        "medianIncomeLow": 84043,
+        "medianIncomeHigh": 91687
+      }
+    },
+    "24009": {
+      "population": {
+        "2019": 92525,
+        "2020": 92921,
+        "2021": 94249,
+        "2022": 94652,
+        "2023": 94828,
+        "2024": 94913
+      },
+      "saipe2024": {
+        "name": "Calvert County",
+        "povertyCount": 5483,
+        "povertyPct": 5.8,
+        "povertyPctLow": 4.4,
+        "povertyPctHigh": 7.2,
+        "childPovertyPct": 6.1,
+        "childPovertyPctLow": 4.0,
+        "childPovertyPctHigh": 8.2,
+        "medianIncome": 121798,
+        "medianIncomeLow": 115187,
+        "medianIncomeHigh": 128409
+      }
+    },
+    "24011": {
+      "population": {
+        "2019": 33406,
+        "2020": 33277,
+        "2021": 33443,
+        "2022": 33539,
+        "2023": 33838,
+        "2024": 34248
+      },
+      "saipe2024": {
+        "name": "Caroline County",
+        "povertyCount": 3730,
+        "povertyPct": 11.1,
+        "povertyPctLow": 8.4,
+        "povertyPctHigh": 13.8,
+        "childPovertyPct": 16.0,
+        "childPovertyPctLow": 10.2,
+        "childPovertyPctHigh": 21.8,
+        "medianIncome": 72564,
+        "medianIncomeLow": 65723,
+        "medianIncomeHigh": 79405
+      }
+    },
+    "24013": {
+      "population": {
+        "2019": 168447,
+        "2020": 172910,
+        "2021": 174282,
+        "2022": 175569,
+        "2023": 176735,
+        "2024": 177108
+      },
+      "saipe2024": {
+        "name": "Carroll County",
+        "povertyCount": 9998,
+        "povertyPct": 5.8,
+        "povertyPctLow": 4.7,
+        "povertyPctHigh": 6.9,
+        "childPovertyPct": 5.4,
+        "childPovertyPctLow": 3.8,
+        "childPovertyPctHigh": 7.0,
+        "medianIncome": 114927,
+        "medianIncomeLow": 107261,
+        "medianIncomeHigh": 122593
+      }
+    },
+    "24015": {
+      "population": {
+        "2019": 102855,
+        "2020": 103805,
+        "2021": 104073,
+        "2022": 104939,
+        "2023": 105676,
+        "2024": 106305
+      },
+      "saipe2024": {
+        "name": "Cecil County",
+        "povertyCount": 9503,
+        "povertyPct": 9.1,
+        "povertyPctLow": 7.2,
+        "povertyPctHigh": 11.0,
+        "childPovertyPct": 11.8,
+        "childPovertyPctLow": 7.9,
+        "childPovertyPctHigh": 15.7,
+        "medianIncome": 89501,
+        "medianIncomeLow": 83534,
+        "medianIncomeHigh": 95468
+      }
+    },
+    "24017": {
+      "population": {
+        "2019": 163257,
+        "2020": 166692,
+        "2021": 168822,
+        "2022": 170376,
+        "2023": 172268,
+        "2024": 174478
+      },
+      "saipe2024": {
+        "name": "Charles County",
+        "povertyCount": 11793,
+        "povertyPct": 6.8,
+        "povertyPctLow": 5.4,
+        "povertyPctHigh": 8.2,
+        "childPovertyPct": 8.1,
+        "childPovertyPctLow": 5.2,
+        "childPovertyPctHigh": 11.0,
+        "medianIncome": 125985,
+        "medianIncomeLow": 121414,
+        "medianIncomeHigh": 130556
+      }
+    },
+    "24019": {
+      "population": {
+        "2019": 31929,
+        "2020": 32523,
+        "2021": 32590,
+        "2022": 32599,
+        "2023": 32922,
+        "2024": 33138
+      },
+      "saipe2024": {
+        "name": "Dorchester County",
+        "povertyCount": 4625,
+        "povertyPct": 14.1,
+        "povertyPctLow": 11.3,
+        "povertyPctHigh": 16.9,
+        "childPovertyPct": 23.6,
+        "childPovertyPctLow": 17.3,
+        "childPovertyPctHigh": 29.9,
+        "medianIncome": 65476,
+        "medianIncomeLow": 58729,
+        "medianIncomeHigh": 72223
+      }
+    },
+    "24021": {
+      "population": {
+        "2019": 259547,
+        "2020": 272787,
+        "2021": 280666,
+        "2022": 288316,
+        "2023": 294154,
+        "2024": 299317
+      },
+      "saipe2024": {
+        "name": "Frederick County",
+        "povertyCount": 15689,
+        "povertyPct": 5.3,
+        "povertyPctLow": 4.3,
+        "povertyPctHigh": 6.3,
+        "childPovertyPct": 5.0,
+        "childPovertyPctLow": 3.0,
+        "childPovertyPctHigh": 7.0,
+        "medianIncome": 121380,
+        "medianIncomeLow": 116312,
+        "medianIncomeHigh": 126448
+      }
+    },
+    "24023": {
+      "population": {
+        "2019": 29014,
+        "2020": 28797,
+        "2021": 28766,
+        "2022": 28619,
+        "2023": 28502,
+        "2024": 28393
+      },
+      "saipe2024": {
+        "name": "Garrett County",
+        "povertyCount": 3420,
+        "povertyPct": 12.3,
+        "povertyPctLow": 9.6,
+        "povertyPctHigh": 15.0,
+        "childPovertyPct": 15.0,
+        "childPovertyPctLow": 9.9,
+        "childPovertyPctHigh": 20.1,
+        "medianIncome": 67553,
+        "medianIncomeLow": 63618,
+        "medianIncomeHigh": 71488
+      }
+    },
+    "24025": {
+      "population": {
+        "2019": 255441,
+        "2020": 261245,
+        "2021": 263348,
+        "2022": 263908,
+        "2023": 264771,
+        "2024": 265514
+      },
+      "saipe2024": {
+        "name": "Harford County",
+        "povertyCount": 18226,
+        "povertyPct": 6.9,
+        "povertyPctLow": 5.5,
+        "povertyPctHigh": 8.3,
+        "childPovertyPct": 8.3,
+        "childPovertyPctLow": 5.7,
+        "childPovertyPctHigh": 10.9,
+        "medianIncome": 110665,
+        "medianIncomeLow": 107333,
+        "medianIncomeHigh": 113997
+      }
+    },
+    "24027": {
+      "population": {
+        "2019": 325690,
+        "2020": 332821,
+        "2021": 335370,
+        "2022": 336439,
+        "2023": 337341,
+        "2024": 339668
+      },
+      "saipe2024": {
+        "name": "Howard County",
+        "povertyCount": 18549,
+        "povertyPct": 5.5,
+        "povertyPctLow": 4.4,
+        "povertyPctHigh": 6.6,
+        "childPovertyPct": 5.9,
+        "childPovertyPctLow": 4.1,
+        "childPovertyPctHigh": 7.7,
+        "medianIncome": 149980,
+        "medianIncomeLow": 144237,
+        "medianIncomeHigh": 155723
+      }
+    },
+    "24029": {
+      "population": {
+        "2019": 19422,
+        "2020": 19124,
+        "2021": 19249,
+        "2022": 19360,
+        "2023": 19441,
+        "2024": 19557
+      },
+      "saipe2024": {
+        "name": "Kent County",
+        "povertyCount": 2667,
+        "povertyPct": 14.6,
+        "povertyPctLow": 11.5,
+        "povertyPctHigh": 17.7,
+        "childPovertyPct": 19.1,
+        "childPovertyPctLow": 13.3,
+        "childPovertyPctHigh": 24.9,
+        "medianIncome": 75873,
+        "medianIncomeLow": 67390,
+        "medianIncomeHigh": 84356
+      }
+    },
+    "24031": {
+      "population": {
+        "2019": 1050688,
+        "2020": 1060856,
+        "2021": 1056087,
+        "2022": 1061132,
+        "2023": 1069397,
+        "2024": 1082273
+      },
+      "saipe2024": {
+        "name": "Montgomery County",
+        "povertyCount": 80053,
+        "povertyPct": 7.5,
+        "povertyPctLow": 6.6,
+        "povertyPctHigh": 8.4,
+        "childPovertyPct": 9.2,
+        "childPovertyPctLow": 7.3,
+        "childPovertyPctHigh": 11.1,
+        "medianIncome": 138870,
+        "medianIncomeLow": 134729,
+        "medianIncomeHigh": 143011
+      }
+    },
+    "24033": {
+      "population": {
+        "2019": 909327,
+        "2020": 965398,
+        "2021": 956603,
+        "2022": 953609,
+        "2023": 956533,
+        "2024": 966629
+      },
+      "saipe2024": {
+        "name": "Prince George's County",
+        "povertyCount": 98134,
+        "povertyPct": 10.4,
+        "povertyPctLow": 9.3,
+        "povertyPctHigh": 11.5,
+        "childPovertyPct": 13.1,
+        "childPovertyPctLow": 10.2,
+        "childPovertyPctHigh": 16.0,
+        "medianIncome": 97634,
+        "medianIncomeLow": 93879,
+        "medianIncomeHigh": 101389
+      }
+    },
+    "24035": {
+      "population": {
+        "2019": 50381,
+        "2020": 50033,
+        "2021": 50921,
+        "2022": 51803,
+        "2023": 52682,
+        "2024": 53688
+      },
+      "saipe2024": {
+        "name": "Queen Anne's County",
+        "povertyCount": 3247,
+        "povertyPct": 6.1,
+        "povertyPctLow": 4.5,
+        "povertyPctHigh": 7.7,
+        "childPovertyPct": 6.8,
+        "childPovertyPctLow": 4.3,
+        "childPovertyPctHigh": 9.3,
+        "medianIncome": 112621,
+        "medianIncomeLow": 101707,
+        "medianIncomeHigh": 123535
+      }
+    },
+    "24037": {
+      "population": {
+        "2019": 113510,
+        "2020": 114006,
+        "2021": 114674,
+        "2022": 115001,
+        "2023": 115479,
+        "2024": 116469
+      },
+      "saipe2024": {
+        "name": "St. Mary's County",
+        "povertyCount": 9044,
+        "povertyPct": 7.9,
+        "povertyPctLow": 6.3,
+        "povertyPctHigh": 9.5,
+        "childPovertyPct": 10.2,
+        "childPovertyPctLow": 7.5,
+        "childPovertyPctHigh": 12.9,
+        "medianIncome": 116969,
+        "medianIncomeLow": 108569,
+        "medianIncomeHigh": 125369
+      }
+    },
+    "24039": {
+      "population": {
+        "2019": 25616,
+        "2020": 24567,
+        "2021": 24563,
+        "2022": 24696,
+        "2023": 25044,
+        "2024": 25241
+      },
+      "saipe2024": {
+        "name": "Somerset County",
+        "povertyCount": 4118,
+        "povertyPct": 20.3,
+        "povertyPctLow": 14.9,
+        "povertyPctHigh": 25.7,
+        "childPovertyPct": 27.0,
+        "childPovertyPctLow": 17.4,
+        "childPovertyPctHigh": 36.6,
+        "medianIncome": 53022,
+        "medianIncomeLow": 46958,
+        "medianIncomeHigh": 59086
+      }
+    },
+    "24041": {
+      "population": {
+        "2019": 37181,
+        "2020": 37522,
+        "2021": 37792,
+        "2022": 37959,
+        "2023": 38067,
+        "2024": 38244
+      },
+      "saipe2024": {
+        "name": "Talbot County",
+        "povertyCount": 3719,
+        "povertyPct": 9.9,
+        "povertyPctLow": 7.6,
+        "povertyPctHigh": 12.2,
+        "childPovertyPct": 13.6,
+        "childPovertyPctLow": 9.0,
+        "childPovertyPctHigh": 18.2,
+        "medianIncome": 87121,
+        "medianIncomeLow": 79347,
+        "medianIncomeHigh": 94895
+      }
+    },
+    "24043": {
+      "population": {
+        "2019": 151049,
+        "2020": 154677,
+        "2021": 155117,
+        "2022": 155407,
+        "2023": 156116,
+        "2024": 157228
+      },
+      "saipe2024": {
+        "name": "Washington County",
+        "povertyCount": 17330,
+        "povertyPct": 11.6,
+        "povertyPctLow": 9.6,
+        "povertyPctHigh": 13.6,
+        "childPovertyPct": 15.0,
+        "childPovertyPctLow": 10.8,
+        "childPovertyPctHigh": 19.2,
+        "medianIncome": 77632,
+        "medianIncomeLow": 73068,
+        "medianIncomeHigh": 82196
+      }
+    },
+    "24045": {
+      "population": {
+        "2019": 103609,
+        "2020": 103563,
+        "2021": 104110,
+        "2022": 104985,
+        "2023": 105585,
+        "2024": 106329
+      },
+      "saipe2024": {
+        "name": "Wicomico County",
+        "povertyCount": 16431,
+        "povertyPct": 16.0,
+        "povertyPctLow": 13.5,
+        "povertyPctHigh": 18.5,
+        "childPovertyPct": 21.0,
+        "childPovertyPctLow": 15.7,
+        "childPovertyPctHigh": 26.3,
+        "medianIncome": 67786,
+        "medianIncomeLow": 61195,
+        "medianIncomeHigh": 74377
+      }
+    },
+    "24047": {
+      "population": {
+        "2019": 52276,
+        "2020": 52522,
+        "2021": 53408,
+        "2022": 54004,
+        "2023": 54229,
+        "2024": 54337
+      },
+      "saipe2024": {
+        "name": "Worcester County",
+        "povertyCount": 5670,
+        "povertyPct": 10.6,
+        "povertyPctLow": 8.4,
+        "povertyPctHigh": 12.8,
+        "childPovertyPct": 15.3,
+        "childPovertyPctLow": 10.7,
+        "childPovertyPctHigh": 19.9,
+        "medianIncome": 81711,
+        "medianIncomeLow": 77061,
+        "medianIncomeHigh": 86361
+      }
+    },
+    "24510": {
+      "population": {
+        "2019": 593490,
+        "2020": 583189,
+        "2021": 576575,
+        "2022": 570663,
+        "2023": 567517,
+        "2024": 568271
+      },
+      "saipe2024": {
+        "name": "Baltimore city",
+        "povertyCount": 98801,
+        "povertyPct": 18.0,
+        "povertyPctLow": 16.0,
+        "povertyPctHigh": 20.0,
+        "childPovertyPct": 24.1,
+        "childPovertyPctLow": 18.6,
+        "childPovertyPctHigh": 29.6,
+        "medianIncome": 63451,
+        "medianIncomeLow": 60646,
+        "medianIncomeHigh": 66256
+      }
+    }
+  }
+}

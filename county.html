@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>County report · Silence the Violence EC</title>
+  <meta name="description" content="Published historical firearm figures for one Maryland county, with sources and limitations.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="support-strip">
+    <div class="shell">
+      <span>You don’t have to face a crisis alone.</span>
+      <a href="tel:988">Call 988</a>
+      <span aria-hidden="true">/</span>
+      <a href="tel:911">Immediate danger? Call 911</a>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html">
+        <img src="images/logo.png" alt="">
+        <span>
+          <strong>Silence the Violence</strong>
+          <small>Ellicott City, Maryland</small>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a class="active" href="map.html" aria-current="page">Risk map</a>
+        <a href="resources.html">Resource directory</a>
+        <a href="board.html">Board</a>
+        <a href="work.html">Our work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="report-hero">
+      <div class="shell">
+        <p><a href="map.html">Maryland county map</a></p>
+        <p class="eyebrow" id="report-period">County report</p>
+        <h1 id="report-name">Loading county…</h1>
+        <p id="report-intro">Published historical figures for residents of this county. These numbers do not describe any person, neighborhood, or ZIP code.</p>
+        <div class="scoreboard" id="report-scoreboard"></div>
+      </div>
+    </section>
+    <div class="shell">
+      <div class="controls">
+        <label>Period
+          <select id="year">
+            <option value="2024" selected>2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+            <option value="2019">2019</option>
+            <option value="TTM">Latest 12 months</option>
+          </select>
+        </label>
+      </div>
+      <p id="report-status" class="muted" role="status"></p>
+      <section class="section" style="border-top:0; padding-top:0; margin-top:0">
+        <p class="eyebrow">This county</p>
+        <h2 id="profile-heading">What the published figures show here.</h2>
+        <p id="report-profile"></p>
+      </section>
+      <section class="section">
+        <p class="eyebrow">What you can do</p>
+        <h2 id="action-heading">Local steps for this county.</h2>
+        <p id="action-intro"></p>
+        <div class="action-grid" id="report-actions"></div>
+      </section>
+      <section class="section">
+        <p class="eyebrow">At a glance</p>
+        <h2>Counts and rates for this county.</h2>
+        <div class="stat-grid" id="report-stats"></div>
+        <p id="report-state" class="muted"></p>
+        <p id="report-ttm"></p>
+      </section>
+      <section class="section">
+        <p class="eyebrow">What the published counts show</p>
+        <h2>Intent, firearm involvement, and change over time.</h2>
+        <ul id="report-insights"></ul>
+        <p class="muted">Shares are calculated only when both counts are published. A suppressed count of 1–9 is not turned into an estimate.</p>
+      </section>
+      <section class="section">
+        <p class="eyebrow">Trend</p>
+        <h2>Firearm death rates, 2019–2024.</h2>
+        <div class="trend-chart" id="report-trend" aria-hidden="true"></div>
+        <div class="table-wrap">
+          <table class="history-table">
+            <caption class="visually-hidden">Published counts and rates by year</caption>
+            <thead>
+              <tr>
+                <th scope="col">Year</th>
+                <th scope="col">Firearm deaths</th>
+                <th scope="col">Firearm homicides</th>
+                <th scope="col">Firearm suicides</th>
+                <th scope="col">All homicides</th>
+                <th scope="col">All suicides</th>
+              </tr>
+            </thead>
+            <tbody id="report-history"></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="section">
+        <p class="eyebrow">Population</p>
+        <h2>How many people live here.</h2>
+        <div id="report-population"></div>
+      </section>
+      <section class="section">
+        <p class="eyebrow">Community context, 2024</p>
+        <h2>Income and poverty, shown separately from the death figures.</h2>
+        <p>These Census estimates describe household income and poverty. They are not a cause of firearm deaths, and they are not a safety rating.</p>
+        <div class="stat-grid context-grid" id="report-context"></div>
+      </section>
+      <section class="section">
+        <p class="eyebrow">Local help</p>
+        <h2>Services listed for this county.</h2>
+        <ul id="report-resources"></ul>
+        <p>Statewide services, and the full county filter, are in the <a href="resources.html">resource directory</a>. For a crisis, call or text 988. For immediate danger, call 911.</p>
+      </section>
+      <section class="section">
+        <h2>How to read this report</h2>
+        <ul>
+          <li>Death figures are CDC vital statistics for the county of residence, not the place where an injury occurred. <a href="https://data.cdc.gov/Injury-Violence/Mapping-Injury-Overdose-and-Violence-County/psx4-wq38">CDC county dataset</a>.</li>
+          <li>CDC suppresses exact counts of 1 to 9. A modeled rate, when published, is labeled with CDC’s interval. A rate CDC did not publish is shown as not published.</li>
+          <li>A comparison with the Maryland rate uses the same CDC measure and period. It is not a safety ranking.</li>
+          <li>Population estimates are Census Bureau July 1 figures. <a href="https://www.census.gov/programs-surveys/popest.html">Census population estimates</a>.</li>
+          <li>Income and poverty figures are Census SAIPE estimates for 2024, with the 90% intervals Census published. <a href="https://www.census.gov/data/datasets/2024/demo/saipe/2024-state-and-county.html">SAIPE 2024</a>.</li>
+          <li>The Maryland Department of Health dashboard includes nonfatal firearm emergency visits and can be viewed by county. Those nonfatal county figures were not copied here because the dashboard did not provide a downloadable table that could be checked. <a href="https://health.maryland.gov/dataoffice/mdh-dashboards/Pages/firearm-violence.aspx">MDH firearm violence dashboard</a>.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-main">
+      <div>
+        <a class="footer-brand" href="index.html">
+          <img src="images/logo.png" alt="">
+          <strong>Silence the Violence</strong>
+        </a>
+        <p>A student-led organization in Ellicott City, Howard County, Maryland.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <a href="index.html">Home</a>
+        <a href="map.html">Risk map</a>
+        <a href="resources.html">Resource directory</a>
+        <a href="board.html">Board</a>
+      </div>
+      <div>
+        <h2>Connect</h2>
+        <a href="about.html">About</a>
+        <a href="work.html">Our work</a>
+        <a href="mailto:silencetheviolenceec@gmail.com">Email our team</a>
+        <a href="https://www.instagram.com/silencetheviolenceec/">Instagram</a>
+      </div>
+      <div>
+        <h2>Someone to talk to</h2>
+        <p class="footer-phone">988</p>
+        <p>Suicide &amp; Crisis Lifeline. Free support, 24/7.</p>
+        <p>If you are in immediate danger, call 911.</p>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <span>© 2026 Silence the Violence EC</span>
+      <span>Historical county data is not a personal safety rating.</span>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+  <script src="js/county.js"></script>
+</body>
+</html>

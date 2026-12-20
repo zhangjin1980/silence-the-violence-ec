@@ -1,0 +1,1161 @@
+{
+  "verifiedOn": "2026-12-20",
+  "note": "This directory lists sourced Maryland mental health and gun violence prevention resources, including a public behavioral health office for every county and Baltimore City. It is not a complete inventory of every clinic or provider in the state. Confirm hours and eligibility on the official page. For more local referrals, dial 211. For a crisis, call or text 988.",
+  "counties": [
+    "Allegany County",
+    "Anne Arundel County",
+    "Baltimore City",
+    "Baltimore County",
+    "Calvert County",
+    "Caroline County",
+    "Carroll County",
+    "Cecil County",
+    "Charles County",
+    "Dorchester County",
+    "Frederick County",
+    "Garrett County",
+    "Harford County",
+    "Howard County",
+    "Kent County",
+    "Montgomery County",
+    "Prince George's County",
+    "Queen Anne's County",
+    "Somerset County",
+    "St. Mary's County",
+    "Talbot County",
+    "Washington County",
+    "Wicomico County",
+    "Worcester County"
+  ],
+  "resources": [
+    {
+      "id": "988",
+      "name": "988 Suicide & Crisis Lifeline",
+      "category": "Mental health",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "Free, confidential support for mental health, emotional distress, or substance use crises. Call, text, or chat 988.",
+      "phone": "988",
+      "where": "Phone, text, or chat from anywhere in Maryland",
+      "url": "https://988.maryland.gov/",
+      "source": "Maryland Department of Health"
+    },
+    {
+      "id": "crisis-text",
+      "name": "Crisis Text Line",
+      "category": "Mental health",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "Text HOME to 741741 to reach a trained crisis counselor. Free, 24/7, confidential.",
+      "phone": "Text HOME to 741741",
+      "where": "Text from anywhere in the United States",
+      "url": "https://www.crisistextline.org/",
+      "source": "Crisis Text Line"
+    },
+    {
+      "id": "211",
+      "name": "211 Maryland",
+      "category": "Mental health",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "Free referrals for food, housing, utilities, health care, mental health, and other essential needs. Dial 211.",
+      "phone": "211",
+      "where": "Phone, statewide",
+      "url": "https://211md.org/",
+      "source": "211 Maryland"
+    },
+    {
+      "id": "mdh-center",
+      "name": "MDH Center for Firearm Violence Prevention and Intervention",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "State hub for a public-health approach to firearm violence prevention, intervention, and community resilience.",
+      "phone": "",
+      "where": "Online, Maryland Department of Health",
+      "url": "https://health.maryland.gov/violence-prevention/Pages/home.aspx",
+      "source": "Maryland Department of Health"
+    },
+    {
+      "id": "mdh-data",
+      "name": "Maryland firearm violence data",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "State public-health information and the Maryland Firearm Violence Data Dashboard.",
+      "phone": "",
+      "where": "Online",
+      "url": "https://health.maryland.gov/violence-prevention/Pages/Data.aspx",
+      "source": "Maryland Department of Health"
+    },
+    {
+      "id": "erpo",
+      "name": "Maryland Extreme Risk Protective Orders",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "Official court information on Extreme Risk Protective Orders, a civil process that can temporarily require firearm surrender.",
+      "phone": "",
+      "where": "District Court of Maryland",
+      "url": "https://www.courts.state.md.us/district/ERPO",
+      "source": "District Court of Maryland"
+    },
+    {
+      "id": "legal-aid",
+      "name": "Maryland Legal Aid",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "Free civil legal help for financially eligible Marylanders, including some family, housing, and domestic-violence-related matters.",
+      "phone": "1-888-465-2468",
+      "where": "Phone and offices statewide; apply online",
+      "url": "https://www.mdlab.org/get-help-services/",
+      "source": "Maryland Legal Aid"
+    },
+    {
+      "id": "childsafe",
+      "name": "Project ChildSafe safety kits",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "Look up participating law-enforcement partners that offer firearm safety kits, including cable-style gun locks.",
+      "phone": "",
+      "where": "Online locator by state and city",
+      "url": "https://projectchildsafe.org/get-a-safety-kit/",
+      "source": "Project ChildSafe"
+    },
+    {
+      "id": "storage-map",
+      "name": "Maryland temporary firearm storage map",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "Locations that have indicated a willingness to consider temporary, voluntary firearm storage. Confirm details with the provider before transporting a firearm.",
+      "phone": "",
+      "where": "Online map of Maryland locations",
+      "url": "https://mdpgv.org/safestoragemap",
+      "source": "Marylanders to Prevent Gun Violence"
+    },
+    {
+      "id": "mdpgv",
+      "name": "Marylanders to Prevent Gun Violence",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "Maryland organization focused on gun violence prevention education, policy resources, and community information.",
+      "phone": "",
+      "where": "Online; Ellicott City mailing address listed on the organization site",
+      "url": "https://mdpgv.org/",
+      "source": "Marylanders to Prevent Gun Violence"
+    },
+    {
+      "id": "mabha",
+      "name": "Maryland local behavioral health authorities",
+      "category": "Mental health",
+      "counties": [
+        "Statewide"
+      ],
+      "area": "Statewide",
+      "summary": "Directory of the local behavioral health authority for each Maryland jurisdiction.",
+      "phone": "",
+      "where": "Online directory by county",
+      "url": "https://mabha.org/getting-help/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-allegany",
+      "name": "Allegany County Health Department",
+      "category": "Mental health",
+      "counties": [
+        "Allegany County"
+      ],
+      "area": "Allegany County",
+      "summary": "The Local Behavioral Health Authority for Allegany County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "301-759-5069",
+      "where": "Allegany County Health Department, P.O. Box 1745, Cumberland, MD 21501",
+      "url": "https://mabha.org/getting-help/allegany-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-anne-arundel",
+      "name": "Anne Arundel County Mental Health Agency",
+      "category": "Mental health",
+      "counties": [
+        "Anne Arundel County"
+      ],
+      "area": "Anne Arundel County",
+      "summary": "The Local Behavioral Health Authority for Anne Arundel County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-222-7858",
+      "where": "Anne Arundel County Mental Health Agency, 1 Truman Parkway, Annapolis, MD 21401",
+      "url": "https://mabha.org/getting-help/anne-arundel-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-baltimore-city",
+      "name": "Behavioral Health System Baltimore",
+      "category": "Mental health",
+      "counties": [
+        "Baltimore City"
+      ],
+      "area": "Baltimore City",
+      "summary": "The Local Behavioral Health Authority for Baltimore City coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-637-1900",
+      "where": "Behavioral Health System Baltimore, 100 South Charles Street, Tower 2, Floor 8, Baltimore, MD 21201",
+      "url": "https://mabha.org/getting-help/baltimore-city/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-baltimore-county",
+      "name": "Baltimore County Bureau of Behavioral Health",
+      "category": "Mental health",
+      "counties": [
+        "Baltimore County"
+      ],
+      "area": "Baltimore County",
+      "summary": "The Local Behavioral Health Authority for Baltimore County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-887-3828",
+      "where": "Baltimore County Department of Health, Bureau of Behavioral Health, 6401 York Road, Third Floor, Baltimore, MD 21212",
+      "url": "https://mabha.org/getting-help/baltimore-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-calvert",
+      "name": "Calvert County Health Department behavioral health",
+      "category": "Mental health",
+      "counties": [
+        "Calvert County"
+      ],
+      "area": "Calvert County",
+      "summary": "The Local Behavioral Health Authority for Calvert County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "443-295-8584",
+      "where": "Calvert County Health Department, P.O. Box 980, Prince Frederick, MD 20678",
+      "url": "https://mabha.org/getting-help/calvert-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-caroline",
+      "name": "Mid-Shore Behavioral Health",
+      "category": "Mental health",
+      "counties": [
+        "Caroline County"
+      ],
+      "area": "Caroline County",
+      "summary": "The Core Service Agency for Caroline County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-770-4801",
+      "where": "Mid-Shore Behavioral Health, 28578 Mary’s Court, Suite 1, Easton, MD 21601",
+      "url": "https://mabha.org/getting-help/caroline-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-carroll",
+      "name": "Carroll County behavioral health authority",
+      "category": "Mental health",
+      "counties": [
+        "Carroll County"
+      ],
+      "area": "Carroll County",
+      "summary": "The Local Behavioral Health Authority for Carroll County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-876-4823",
+      "where": "290 South Center Street, Westminster, MD 21157",
+      "url": "https://mabha.org/getting-help/carroll-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-cecil",
+      "name": "Cecil County Core Service Agency",
+      "category": "Mental health",
+      "counties": [
+        "Cecil County"
+      ],
+      "area": "Cecil County",
+      "summary": "The Core Service Agency for Cecil County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-996-5112",
+      "where": "Cecil County Core Service Agency, 401 Bow Street, Elkton, MD 21921",
+      "url": "https://mabha.org/getting-help/cecil-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-charles",
+      "name": "Charles County Local Behavioral Health Authority",
+      "category": "Mental health",
+      "counties": [
+        "Charles County"
+      ],
+      "area": "Charles County",
+      "summary": "The Local Behavioral Health Authority for Charles County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "301-609-5757",
+      "where": "4545 Crain Highway, White Plains, MD 20695",
+      "url": "https://mabha.org/getting-help/charles-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-dorchester",
+      "name": "Mid-Shore Behavioral Health",
+      "category": "Mental health",
+      "counties": [
+        "Dorchester County"
+      ],
+      "area": "Dorchester County",
+      "summary": "The Core Service Agency for Dorchester County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-770-4801",
+      "where": "Mid-Shore Behavioral Health, 28578 Mary’s Court, Suite 1, Easton, MD 21601",
+      "url": "https://mabha.org/getting-help/dorchester-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-frederick",
+      "name": "Frederick County Health Department behavioral health",
+      "category": "Mental health",
+      "counties": [
+        "Frederick County"
+      ],
+      "area": "Frederick County",
+      "summary": "The Local Behavioral Health Authority for Frederick County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "301-600-1755",
+      "where": "Frederick County Health Department, Behavioral Health Services, 350 Montevue Lane, Frederick, MD 21702",
+      "url": "https://mabha.org/getting-help/frederick-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-garrett",
+      "name": "Garrett County Behavioral Health Authority",
+      "category": "Mental health",
+      "counties": [
+        "Garrett County"
+      ],
+      "area": "Garrett County",
+      "summary": "The Local Behavioral Health Authority for Garrett County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "301-334-7440",
+      "where": "Garrett County Behavioral Health Authority, 1025 Memorial Drive, Oakland, MD 21550",
+      "url": "https://mabha.org/getting-help/garrett-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-harford",
+      "name": "Office on Mental Health of Harford County",
+      "category": "Mental health",
+      "counties": [
+        "Harford County"
+      ],
+      "area": "Harford County",
+      "summary": "The Core Service Agency for Harford County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-803-8726",
+      "where": "Office on Mental Health of Harford County, 2231 Conowingo Road, Suite A, Bel Air, MD 21015",
+      "url": "https://mabha.org/getting-help/harford-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-howard",
+      "name": "Howard County Health Department behavioral health",
+      "category": "Mental health",
+      "counties": [
+        "Howard County"
+      ],
+      "area": "Howard County",
+      "summary": "The Local Behavioral Health Authority for Howard County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-313-6202",
+      "where": "Howard County Health Department, 8930 Stanford Road, Columbia, MD 21046",
+      "url": "https://mabha.org/getting-help/howard-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-kent",
+      "name": "Mid-Shore Behavioral Health",
+      "category": "Mental health",
+      "counties": [
+        "Kent County"
+      ],
+      "area": "Kent County",
+      "summary": "The Core Service Agency for Kent County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-770-4801",
+      "where": "Mid-Shore Behavioral Health, 28578 Mary’s Court, Suite 1, Easton, MD 21601",
+      "url": "https://mabha.org/getting-help/kent-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-montgomery",
+      "name": "Montgomery County behavioral health authority",
+      "category": "Mental health",
+      "counties": [
+        "Montgomery County"
+      ],
+      "area": "Montgomery County",
+      "summary": "The Local Behavioral Health Authority for Montgomery County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "240-777-1400",
+      "where": "Department of Health and Human Services, 401 Hungerford Drive, 1st floor, Rockville, MD 20850",
+      "url": "https://mabha.org/getting-help/montgomery-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-prince-georges",
+      "name": "Prince George's County Health Department behavioral health",
+      "category": "Mental health",
+      "counties": [
+        "Prince George's County"
+      ],
+      "area": "Prince George's County",
+      "summary": "The Local Behavioral Health Authority for Prince George's County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "301-856-9500",
+      "where": "Dyer Regional Health Center, 9314 Piscataway Road, Clinton, MD 20735",
+      "url": "https://mabha.org/getting-help/prince-georges-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-queen-annes",
+      "name": "Mid-Shore Behavioral Health",
+      "category": "Mental health",
+      "counties": [
+        "Queen Anne's County"
+      ],
+      "area": "Queen Anne's County",
+      "summary": "The Core Service Agency for Queen Anne's County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-770-4801",
+      "where": "Mid-Shore Behavioral Health, 28578 Mary’s Court, Suite 1, Easton, MD 21601",
+      "url": "https://mabha.org/getting-help/queen-annes-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-somerset",
+      "name": "Somerset County Local Behavioral Health Authority",
+      "category": "Mental health",
+      "counties": [
+        "Somerset County"
+      ],
+      "area": "Somerset County",
+      "summary": "The Local Behavioral Health Authority for Somerset County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "443-523-1700",
+      "where": "8929 Sign Post Road, Suite 2, Westover, MD 21871",
+      "url": "https://mabha.org/getting-help/somerset-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-st-marys",
+      "name": "St. Mary's County Health Department behavioral health",
+      "category": "Mental health",
+      "counties": [
+        "St. Mary's County"
+      ],
+      "area": "St. Mary's County",
+      "summary": "The Local Behavioral Health Authority for St. Mary's County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "301-475-4330",
+      "where": "St. Mary's County Health Department, 21580 Peabody Street, Leonardtown, MD 20650",
+      "url": "https://mabha.org/getting-help/st-marys-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-talbot",
+      "name": "Mid-Shore Behavioral Health",
+      "category": "Mental health",
+      "counties": [
+        "Talbot County"
+      ],
+      "area": "Talbot County",
+      "summary": "The Core Service Agency for Talbot County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-770-4801",
+      "where": "Mid-Shore Behavioral Health, 28578 Mary’s Court, Suite 1, Easton, MD 21601",
+      "url": "https://mabha.org/getting-help/talbot-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-washington",
+      "name": "Washington County Mental Health Authority",
+      "category": "Mental health",
+      "counties": [
+        "Washington County"
+      ],
+      "area": "Washington County",
+      "summary": "The Core Service Agency for Washington County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "301-739-2490",
+      "where": "Washington County Mental Health Authority, 339 East Antietam Street, Suite 5, Hagerstown, MD 21740",
+      "url": "https://mabha.org/getting-help/washington-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-wicomico",
+      "name": "Wicomico Behavioral Health Authority",
+      "category": "Mental health",
+      "counties": [
+        "Wicomico County"
+      ],
+      "area": "Wicomico County",
+      "summary": "The Local Behavioral Health Authority for Wicomico County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-543-6981",
+      "where": "Wicomico Behavioral Health Authority, 108 East Main Street, Salisbury, MD 21801",
+      "url": "https://mabha.org/getting-help/wicomico-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "bha-worcester",
+      "name": "Worcester County Local Behavioral Health Authority",
+      "category": "Mental health",
+      "counties": [
+        "Worcester County"
+      ],
+      "area": "Worcester County",
+      "summary": "The Local Behavioral Health Authority for Worcester County coordinates publicly funded mental health services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-632-3366",
+      "where": "Worcester County Local Behavioral Health Authority, 6040 Public Landing Road, Snow Hill, MD 21863",
+      "url": "https://mabha.org/getting-help/worcester-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "laa-cecil-laa",
+      "name": "Cecil County Local Addictions Authority",
+      "category": "Mental health",
+      "counties": [
+        "Cecil County"
+      ],
+      "area": "Cecil County",
+      "summary": "The Local Addictions Authority for Cecil County coordinates publicly funded substance use services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-996-5106 ext. 299",
+      "where": "Cecil County Health Department, 401 Bow Street, Elkton, MD 21921",
+      "url": "https://mabha.org/getting-help/cecil-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "laa-dorchester-laa",
+      "name": "Dorchester County Addictions Program",
+      "category": "Mental health",
+      "counties": [
+        "Dorchester County"
+      ],
+      "area": "Dorchester County",
+      "summary": "The Local Addictions Authority for Dorchester County coordinates publicly funded substance use services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-228-7714 ext. 106",
+      "where": "Dorchester County Addictions Program, 524 Race Street, 1st floor, Cambridge, MD 21613",
+      "url": "https://mabha.org/getting-help/dorchester-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "laa-kent-laa",
+      "name": "Kent County Health Department addictions services",
+      "category": "Mental health",
+      "counties": [
+        "Kent County"
+      ],
+      "area": "Kent County",
+      "summary": "The Local Addictions Authority for Kent County coordinates publicly funded substance use services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-778-5864",
+      "where": "Kent County Health Department, 300 Scheeler Road, Chestertown, MD 21620",
+      "url": "https://mabha.org/getting-help/kent-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "laa-talbot-laa",
+      "name": "Talbot County Health Department addictions services",
+      "category": "Mental health",
+      "counties": [
+        "Talbot County"
+      ],
+      "area": "Talbot County",
+      "summary": "The Local Addictions Authority for Talbot County coordinates publicly funded substance use services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "410-819-5600",
+      "where": "Talbot County Health Department, 100 South Hanson Street, Easton, MD 21601",
+      "url": "https://mabha.org/getting-help/talbot-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "laa-washington-laa",
+      "name": "Washington County Health Department behavioral health",
+      "category": "Mental health",
+      "counties": [
+        "Washington County"
+      ],
+      "area": "Washington County",
+      "summary": "The Local Addictions Authority for Washington County coordinates publicly funded substance use services. This office line is not a 24/7 crisis line. For a crisis, call or text 988.",
+      "phone": "240-313-3310",
+      "where": "Washington County Health Department, Division of Behavioral Health Services, 925 N. Burhans Blvd, Hagerstown, MD 21742",
+      "url": "https://mabha.org/getting-help/washington-county/",
+      "source": "Maryland Association of Behavioral Health Authorities"
+    },
+    {
+      "id": "aa-warmline",
+      "name": "Anne Arundel County Crisis Warmline",
+      "category": "Mental health",
+      "counties": [
+        "Anne Arundel County"
+      ],
+      "area": "Anne Arundel County",
+      "phone": "410-768-5522",
+      "where": "Phone, 24/7, for Anne Arundel County residents",
+      "url": "https://aamentalhealth.org/programs-services/crisis-services",
+      "source": "Anne Arundel County Mental Health Agency",
+      "summary": "24/7 mental health and substance use support and referrals for Anne Arundel County."
+    },
+    {
+      "id": "bmore-crisis",
+      "name": "Baltimore Crisis Response",
+      "category": "Mental health",
+      "counties": [
+        "Baltimore City"
+      ],
+      "area": "Baltimore City",
+      "phone": "410-433-5175",
+      "where": "Phone, 24/7, Baltimore City",
+      "url": "https://www.baltimorecity.gov/emergency/about-us/what-to-do-emergency",
+      "source": "Baltimore City Government",
+      "summary": "Baltimore City Health Department lists Baltimore Crisis Response for 24/7 mental health crisis services."
+    },
+    {
+      "id": "baltco-crisis",
+      "name": "Baltimore County Crisis Response System",
+      "category": "Mental health",
+      "counties": [
+        "Baltimore County"
+      ],
+      "area": "Baltimore County",
+      "phone": "410-931-2214",
+      "where": "Phone, Baltimore County",
+      "url": "https://www.baltimorecountymd.gov/departments/health/health-services/mental",
+      "source": "Baltimore County Government",
+      "summary": "County crisis response line listed by the Baltimore County Department of Health."
+    },
+    {
+      "id": "fred-hotline",
+      "name": "Frederick County Hotline",
+      "category": "Mental health",
+      "counties": [
+        "Frederick County"
+      ],
+      "area": "Frederick County",
+      "phone": "301-662-2255",
+      "where": "Phone, 24-hour call center; walk-in crisis care at 340 Montevue Lane, Frederick",
+      "url": "https://fcmha.org/how-we-help/24-hour-mha-call-center",
+      "source": "Mental Health Association of Frederick County",
+      "summary": "Information, referral, crisis intervention, and entry point for mobile crisis and walk-in services."
+    },
+    {
+      "id": "harford-crisis",
+      "name": "Harford Crisis Response",
+      "category": "Mental health",
+      "counties": [
+        "Harford County"
+      ],
+      "area": "Harford County",
+      "phone": "1-800-639-8783",
+      "where": "Phone, 24/7, Harford County",
+      "url": "https://harfordmentalhealth.org/harford-crisis-response/",
+      "source": "Harford County Office on Mental Health",
+      "summary": "24/7 hotline and mobile crisis access for Harford County."
+    },
+    {
+      "id": "grassroots",
+      "name": "Grassroots Crisis Intervention Center",
+      "category": "Mental health",
+      "counties": [
+        "Howard County"
+      ],
+      "area": "Howard County",
+      "phone": "410-531-6677",
+      "where": "Phone and walk-in at 8990 Old Annapolis Road, Suite A, Columbia",
+      "url": "https://grassrootscrisis.org/crisis-line/",
+      "source": "Grassroots Crisis Intervention",
+      "summary": "24-hour crisis line and walk-in counseling in Howard County."
+    },
+    {
+      "id": "moco-crisis",
+      "name": "Montgomery County Crisis Center",
+      "category": "Mental health",
+      "counties": [
+        "Montgomery County"
+      ],
+      "area": "Montgomery County",
+      "phone": "240-777-4000",
+      "where": "Phone, or walk-in at 1301 Piccard Drive, Rockville",
+      "url": "https://www.montgomerycountymd.gov/department-health-human-services/about-us/behavioral-health-crisis-services/crisis-center",
+      "source": "Montgomery County Department of Health and Human Services",
+      "summary": "Free 24/7 crisis services by phone or in person for Montgomery County residents."
+    },
+    {
+      "id": "pg-crisis",
+      "name": "Prince George's County Mobile Crisis Response",
+      "category": "Mental health",
+      "counties": [
+        "Prince George's County"
+      ],
+      "area": "Prince George's County",
+      "phone": "301-429-2185",
+      "where": "Phone, 24/7, Prince George's County",
+      "url": "https://imindhealth.net/service/mobile-response-team-mrt/",
+      "source": "iMind Behavioral Health",
+      "summary": "County mobile crisis response. iMind also lists 301-900-HELP."
+    },
+    {
+      "id": "hopeworks",
+      "name": "HopeWorks of Howard County",
+      "category": "Mental health",
+      "counties": [
+        "Howard County"
+      ],
+      "area": "Howard County",
+      "phone": "410-997-2272",
+      "where": "24-hour helpline; office at 9770 Patuxent Woods Drive, Suite 300, Columbia",
+      "url": "https://hopeworksofhc.org/get-help/",
+      "source": "HopeWorks of Howard County",
+      "summary": "Support for people affected by sexual violence, dating violence, intimate partner violence, and human trafficking."
+    },
+    {
+      "id": "house-of-ruth",
+      "name": "House of Ruth Maryland",
+      "category": "Mental health",
+      "counties": [
+        "Baltimore City",
+        "Baltimore County"
+      ],
+      "area": "Baltimore City, Baltimore County",
+      "phone": "410-889-7884",
+      "where": "24-hour hotline; services in Baltimore City, Baltimore County, and other listed Maryland locations",
+      "url": "https://hruth.org/contact/",
+      "source": "House of Ruth Maryland",
+      "summary": "Services for people experiencing intimate partner violence."
+    },
+    {
+      "id": "safe-streets",
+      "name": "Safe Streets Baltimore",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Baltimore City"
+      ],
+      "area": "Baltimore City",
+      "phone": "",
+      "where": "Baltimore City program sites listed on the city page",
+      "url": "https://www.baltimorecity.gov/monse/gun-violence-intervention/safe-streets",
+      "source": "Baltimore City Mayor’s Office of Neighborhood Safety and Engagement",
+      "summary": "Community violence intervention focused on outreach, conflict mediation, and violence interruption."
+    },
+    {
+      "id": "jhh-hvip",
+      "name": "Johns Hopkins Hospital Break the Cycle violence intervention program",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Baltimore City"
+      ],
+      "area": "Baltimore City",
+      "phone": "410-955-0979",
+      "where": "Johns Hopkins Hospital, Baltimore",
+      "url": "https://www.hopkinsmedicine.org/surgery/specialty-areas/acute-care-surgery/injury-prevention-program",
+      "source": "Johns Hopkins Medicine",
+      "summary": "Hospital-based support for patients and clients affected by community violence."
+    },
+    {
+      "id": "howard-locks",
+      "name": "Howard County Gun Lock Program",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Howard County"
+      ],
+      "area": "Howard County",
+      "phone": "",
+      "where": "All Howard County library locations",
+      "url": "https://www.howardcountymd.gov/health/gun-lock-program",
+      "source": "Howard County Government",
+      "summary": "Free gun safety locks for Howard County adults at county libraries. Do not bring firearms to the library."
+    },
+    {
+      "id": "aa-locks",
+      "name": "Anne Arundel County free gun locks",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Anne Arundel County"
+      ],
+      "area": "Anne Arundel County",
+      "phone": "",
+      "where": "Any Anne Arundel County library branch, NO HARM VIP in Annapolis, or Man Up Anne Arundel in Severn",
+      "url": "https://www.aahealth.org/gun-violence-intervention-team/active-projects/free-gun-locks",
+      "source": "Anne Arundel County Department of Health",
+      "summary": "Free gun safety locks for Anne Arundel County adults, 18 and older. Do not bring firearms to pickup locations."
+    },
+    {
+      "id": "moc-locks",
+      "name": "Montgomery County police gun locks",
+      "category": "Gun violence prevention",
+      "counties": [
+        "Montgomery County"
+      ],
+      "area": "Montgomery County",
+      "phone": "",
+      "where": "Each Montgomery County police district station",
+      "url": "https://www.montgomerycountymd.gov/montgomery-county-police-department/how-do-i/gun-lock-gun-safety",
+      "source": "Montgomery County Department of Police",
+      "summary": "Free gun locks available to the public at each police district station."
+    },
+    {
+      "id": "eastern-shore",
+      "name": "Santé Eastern Shore Crisis Response",
+      "category": "Mental health",
+      "counties": [
+        "Caroline County",
+        "Cecil County",
+        "Dorchester County",
+        "Kent County",
+        "Queen Anne's County",
+        "Somerset County",
+        "Talbot County",
+        "Wicomico County",
+        "Worcester County"
+      ],
+      "area": "Eastern Shore",
+      "summary": "24/7 crisis hotline for nine Eastern Shore counties.",
+      "phone": "1-888-407-8018",
+      "where": "Phone, serving Caroline, Cecil, Dorchester, Kent, Queen Anne's, Somerset, Talbot, Wicomico, and Worcester counties",
+      "url": "https://santeeasternshore.org/",
+      "source": "Santé Eastern Shore Crisis Response"
+    },
+    {
+      "id": "mcrs-allegany-county",
+      "name": "Allegany County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Allegany County"
+      ],
+      "area": "Allegany County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: CarePoint Response. Listed hours: Monday–Friday.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Allegany County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-anne-arundel-county",
+      "name": "Anne Arundel County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Anne Arundel County"
+      ],
+      "area": "Anne Arundel County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Anne Arundel County Mental Health Agency. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Anne Arundel County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-baltimore-city",
+      "name": "Baltimore City mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Baltimore City"
+      ],
+      "area": "Baltimore City",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: CarePoint Response and Santé Group. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Baltimore City",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-baltimore-county",
+      "name": "Baltimore County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Baltimore County"
+      ],
+      "area": "Baltimore County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group. Listed hours: Monday–Friday, 8:00 am–4:00 pm.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Baltimore County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-calvert-county",
+      "name": "Calvert County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Calvert County"
+      ],
+      "area": "Calvert County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Calvert County Health Department. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Calvert County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-caroline-county",
+      "name": "Caroline County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Caroline County"
+      ],
+      "area": "Caroline County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group, Mid Shore Region. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Caroline County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-carroll-county",
+      "name": "Carroll County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Carroll County"
+      ],
+      "area": "Carroll County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Carroll County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-cecil-county",
+      "name": "Cecil County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Cecil County"
+      ],
+      "area": "Cecil County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Cecil County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-charles-county",
+      "name": "Charles County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Charles County"
+      ],
+      "area": "Charles County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group. Listed hours: Monday–Friday, 8:00 am–midnight.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Charles County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-dorchester-county",
+      "name": "Dorchester County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Dorchester County"
+      ],
+      "area": "Dorchester County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group, Mid Shore Region. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Dorchester County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-frederick-county",
+      "name": "Frederick County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Frederick County"
+      ],
+      "area": "Frederick County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Mental Health Association of Frederick. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Frederick County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-garrett-county",
+      "name": "Garrett County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Garrett County"
+      ],
+      "area": "Garrett County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: CarePoint Response. Listed hours: Monday–Friday, 24 hours.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Garrett County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-harford-county",
+      "name": "Harford County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Harford County"
+      ],
+      "area": "Harford County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Harford County Core Service Agency. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Harford County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-howard-county",
+      "name": "Howard County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Howard County"
+      ],
+      "area": "Howard County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Grassroots Crisis Intervention and Santé Group. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Howard County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-kent-county",
+      "name": "Kent County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Kent County"
+      ],
+      "area": "Kent County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group, Mid Shore Region. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Kent County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-montgomery-county",
+      "name": "Montgomery County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Montgomery County"
+      ],
+      "area": "Montgomery County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Montgomery County Department of Health and Human Services. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Montgomery County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-prince-georges-county",
+      "name": "Prince George's County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Prince George's County"
+      ],
+      "area": "Prince George's County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: iMind Behavioral Health. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Prince George's County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-queen-annes-county",
+      "name": "Queen Anne's County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Queen Anne's County"
+      ],
+      "area": "Queen Anne's County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group, Mid Shore Region. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Queen Anne's County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-somerset-county",
+      "name": "Somerset County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Somerset County"
+      ],
+      "area": "Somerset County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Somerset County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-st.-marys-county",
+      "name": "St. Mary's County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "St. Mary's County"
+      ],
+      "area": "St. Mary's County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group. Listed hours: Monday–Friday, 8:00 am–midnight.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in St. Mary's County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-talbot-county",
+      "name": "Talbot County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Talbot County"
+      ],
+      "area": "Talbot County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group, Mid Shore Region. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Talbot County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-washington-county",
+      "name": "Washington County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Washington County"
+      ],
+      "area": "Washington County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Potomac Community Services. Listed hours: Monday–Friday, 7:00 am–11:00 pm.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Washington County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-wicomico-county",
+      "name": "Wicomico County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Wicomico County"
+      ],
+      "area": "Wicomico County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Santé Group. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Wicomico County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    },
+    {
+      "id": "mcrs-worcester-county",
+      "name": "Worcester County mobile crisis response",
+      "category": "Mental health",
+      "counties": [
+        "Worcester County"
+      ],
+      "area": "Worcester County",
+      "summary": "Maryland Department of Health lists mobile crisis response for this county. Access is through 988. Provider: Worcester County Health Department. Listed hours: 24/7/365.",
+      "phone": "988",
+      "where": "Call or text 988 to reach mobile crisis response in Worcester County",
+      "url": "https://health.maryland.gov/bha/Documents/MCT.ACT%20Resource%20Guide.pdf",
+      "source": "Maryland Department of Health, Crisis Services and ACT Resource Guide"
+    }
+  ]
+}

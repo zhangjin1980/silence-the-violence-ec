@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Risk map · Silence the Violence EC</title>
+  <meta name="description" content="Historical county-level firearm deaths in Maryland from CDC vital statistics, with ZIP code lookup, sources, and limitations.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="support-strip">
+    <div class="shell">
+      <span>You don’t have to face a crisis alone.</span>
+      <a href="tel:988">Call 988</a>
+      <span aria-hidden="true">/</span>
+      <a href="tel:911">Immediate danger? Call 911</a>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html">
+        <img src="images/logo.png" alt="">
+        <span>
+          <strong>Silence the Violence</strong>
+          <small>Ellicott City, Maryland</small>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a class="active" href="map.html" aria-current="page">Risk map</a>
+        <a href="resources.html">Resource directory</a>
+        <a href="board.html">Board</a>
+        <a href="work.html">Our work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="shell">
+      <div class="page-heading">
+        <p class="eyebrow">Maryland · County explorer</p>
+        <h1>Understand your community.</h1>
+        <p>Explore published firearm figures across all 24 Maryland jurisdictions. Start with the map, search for a county, or enter a ZIP code. These are historical deaths among residents. They do not predict whether any person will be harmed, and they do not label a place or group as dangerous.</p>
+      </div>
+
+      <div class="data-note">
+        <p><strong>2019–2024 and the latest 12 months.</strong> County calendar-year figures are from CDC and are as of May 14, 2026. The latest 12-month figures cover August 2025 through July 2026 and are as of December 7, 2026. A ZIP lookup opens county data. It does not show deaths inside that ZIP code.</p>
+        <a href="https://data.cdc.gov/Injury-Violence/Mapping-Injury-Overdose-and-Violence-County/psx4-wq38">View the CDC dataset</a>
+      </div>
+
+      <form class="zip-form" id="zip-form">
+        <label>ZIP code
+          <input id="zip-input" type="text" inputmode="numeric" maxlength="5" placeholder="21043" autocomplete="postal-code">
+        </label>
+        <button type="submit">Show county data</button>
+      </form>
+      <p id="zip-status" class="muted" role="status"></p>
+
+      <div class="controls">
+        <label>Period
+          <select id="year">
+            <option value="2024" selected>2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+            <option value="2019">2019</option>
+            <option value="TTM">Latest 12 months</option>
+          </select>
+        </label>
+        <label>Map measure
+          <select id="measure">
+            <option value="FA_Deaths" selected>All firearm deaths</option>
+            <option value="FA_Homicide">Firearm homicides</option>
+            <option value="FA_Suicide">Firearm suicides</option>
+            <option value="All_Homicide">All homicides</option>
+            <option value="All_Suicide">All suicides</option>
+          </select>
+        </label>
+      </div>
+
+      <p id="map-status" class="muted" role="status">Loading county figures…</p>
+
+      <div class="map-layout">
+        <section class="map-explorer-stage" aria-labelledby="map-stage-title">
+          <div class="map-view-toolbar">
+            <div>
+              <span>Interactive map</span>
+              <strong id="map-stage-title">Flat view</strong>
+            </div>
+            <div class="view-toggle" role="group" aria-label="Map view">
+              <button type="button" id="view-flat" class="active" aria-pressed="true">Flat</button>
+              <button type="button" id="view-dimensional" aria-pressed="false">Dimensional</button>
+            </div>
+          </div>
+          <svg id="md-map" viewBox="0 0 900 540" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">Maryland counties shaded by historical death rates</title>
+            <desc id="map-desc">Select a county to open its published counts, local reading, and county services. Darker shading means a higher historical rate among residents, not a safety prediction.</desc>
+          </svg>
+          <p class="map-caption">Select a county to open its local report.</p>
+          <div class="map-legend" id="map-legend" aria-hidden="true"></div>
+          <p class="dimension-note">Color represents the displayed rate. Geography is county of residence. The dimensional tilt is optional.</p>
+        </section>
+        <aside class="map-preview" id="map-preview" aria-live="polite">
+          <p class="eyebrow">County preview</p>
+          <h2 id="preview-name">Choose a county</h2>
+          <p id="preview-detail">Move across the map, or use the county list, to see the published figure. Select the county to open its report, including what stands out locally and which services are listed for that county.</p>
+          <dl class="preview-stats" id="preview-stats" hidden>
+            <div><dt>Published count</dt><dd id="preview-count">—</dd></div>
+            <div><dt>Rate per 100,000</dt><dd id="preview-rate">—</dd></div>
+          </dl>
+          <a class="button primary" id="preview-link" href="map.html" hidden>Open county report</a>
+        </aside>
+      </div>
+
+      <section class="county-list-section">
+        <p class="eyebrow">Find your county</p>
+        <h2>Local context, clearly explained.</h2>
+        <div class="county-toolbar">
+          <label>Search counties
+            <input id="county-search" type="search" placeholder="Howard, Baltimore…" autocomplete="off">
+          </label>
+          <label>Sort by
+            <select id="county-sort">
+              <option value="name">County name</option>
+              <option value="rate">Highest displayed rate</option>
+            </select>
+          </label>
+        </div>
+        <p id="county-count" class="muted">24 counties shown</p>
+        <div class="county-list" id="county-list"></div>
+      </section>
+
+      <section class="section">
+        <h2>What the county report shows</h2>
+        <p>For the selected county and period, the report starts with a local reading of the published figures and the services listed for that county. It then lists firearm deaths, firearm homicides, firearm suicides, all homicides, and all suicides. It also shows published intent shares when both counts are available, the 2019–2024 trend, Census population, and 2024 income and poverty estimates as separate context. CDC notes that firearm homicides and firearm suicides may not add up to all firearm deaths, because that total also includes unintentional, legal-intervention, and undetermined deaths.</p>
+        <p>CDC’s state file reports 716 firearm deaths among Maryland residents in 2024, a rate of 11.6 per 100,000, with data as of June 22, 2026. That file also reports 404 firearm homicides and 302 firearm suicides in 2024. For August 2025 through July 2026, the same state file reports 534 firearm deaths, a rate of 8.6 per 100,000, as of December 7, 2026. <a href="https://data.cdc.gov/Injury-Violence/Mapping-Injury-Overdose-and-Violence-State/fpsi-y8tj">CDC state dataset</a>.</p>
+        <p>The Maryland Department of Health reported 671 firearm fatalities in 2024 and 780 emergency department visits for nonfatal firearm injuries. Those statewide figures can differ from CDC counts because the agencies and methods differ. This map uses the CDC county file so every jurisdiction comes from one named source. <a href="https://health.maryland.gov/violence-prevention/Pages/Data.aspx">MDH firearm violence data</a>.</p>
+      </section>
+
+      <section class="section">
+        <h2>Limitations</h2>
+        <ul>
+          <li>These are historical death counts and rates. They are not a forecast, a safety score, or advice about where to go.</li>
+          <li>A ZIP code lookup opens county data. It does not show how many deaths occurred inside that ZIP code. ZIP codes are matched with the U.S. Census Bureau 2020 ZIP Code Tabulation Area file.</li>
+          <li>CDC suppresses exact counts of 1 to 9 deaths. Those counties show “1–9,” not an invented number.</li>
+          <li>When a county has 1 to 9 deaths, CDC may still publish a modeled rate. Modeled rates are labeled and can have wide intervals.</li>
+          <li>If CDC did not publish a rate, the county is shown as “Not published.”</li>
+          <li>County counts should not be added up to recreate a state total. Suppression, residence rules, and later revisions can make sums disagree.</li>
+          <li>A higher historical rate is not a statement that a county, neighborhood, or community is dangerous.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-main">
+      <div>
+        <a class="footer-brand" href="index.html">
+          <img src="images/logo.png" alt="">
+          <strong>Silence the Violence</strong>
+        </a>
+        <p>A student-led organization in Ellicott City, Howard County, Maryland.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <a href="index.html">Home</a>
+        <a href="map.html">Risk map</a>
+        <a href="resources.html">Resource directory</a>
+        <a href="board.html">Board</a>
+      </div>
+      <div>
+        <h2>Connect</h2>
+        <a href="about.html">About</a>
+        <a href="work.html">Our work</a>
+        <a href="mailto:silencetheviolenceec@gmail.com">Email our team</a>
+        <a href="https://www.instagram.com/silencetheviolenceec/">Instagram</a>
+      </div>
+      <div>
+        <h2>Someone to talk to</h2>
+        <p class="footer-phone">988</p>
+        <p>Suicide &amp; Crisis Lifeline. Free support, 24/7.</p>
+        <p>If you are in immediate danger, call 911.</p>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <span>© 2026 Silence the Violence EC</span>
+      <span>Historical county data is not a personal safety rating.</span>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>
